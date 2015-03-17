@@ -3,6 +3,7 @@ Implementions and bindings
 
 * C# Version : https://github.com/lvzixun/sproto-Csharp
 * C# Version : https://github.com/jintiao/sproto-cs  (The example of Unity3d https://github.com/jintiao/sproto-u3d)
+* Python binding : https://github.com/spin6lock/python-sproto
 
 Syntax files for editor
 ====
