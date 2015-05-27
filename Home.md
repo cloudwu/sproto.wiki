@@ -6,6 +6,7 @@ Implementions and bindings
 * Python binding : https://github.com/spin6lock/python-sproto
 * (yet another) Python binding: https://github.com/hqwrong/py-sproto
 * JIT Version : https://github.com/lvzixun/sproto-JIT
+* sproto dump : https://github.com/lvzixun/sproto_dump
 
 Syntax files for editor
 ====
