@@ -7,6 +7,7 @@ Implementions and bindings
 * (yet another) Python binding: https://github.com/hqwrong/py-sproto
 * JIT Version : https://github.com/lvzixun/sproto-JIT
 * sproto dump : https://github.com/lvzixun/sproto_dump
+* golang version: https://github.com/xjdrew/gosproto
 
 Syntax files for editor
 ====
