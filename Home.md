@@ -15,5 +15,6 @@ Syntax files for editor
 * vim : https://github.com/spin6lock/vim_sproto
 * sublime : https://github.com/lvzixun/sublime-sproto-syntax
 * atom : https://github.com/m2q1n9/atom-sproto-syntax
+* emacs : https://github.com/m2q1n9/sproto-mode
 
  
