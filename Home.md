@@ -10,6 +10,7 @@ Implementions and bindings
 * JIT Version : https://github.com/lvzixun/sproto-JIT
 * sproto dump : https://github.com/lvzixun/sproto_dump
 * golang version: https://github.com/xjdrew/gosproto
+* PHP version: https://github.com/firedtoad/psproto
 
 Syntax files for editor
 ====
