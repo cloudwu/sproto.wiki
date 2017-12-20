@@ -11,7 +11,7 @@ Implementions and bindings
 * sproto dump : https://github.com/lvzixun/sproto_dump
 * golang version: https://github.com/xjdrew/gosproto
 * PHP version: https://github.com/firedtoad/psproto
-
+* JS version: https://github.com/zhangshiqian1214/sproto-js
 Syntax files for editor
 ====
 
