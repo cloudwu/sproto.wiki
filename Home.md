@@ -1,4 +1,4 @@
-Implementions and bindings
+Implementations and bindings
 ====
 
 * C# Version : https://github.com/lvzixun/sproto-Csharp
