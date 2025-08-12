@@ -21,5 +21,6 @@ Syntax files for editor
 * atom : https://github.com/m2q1n9/atom-sproto-syntax
 * emacs : https://github.com/m2q1n9/sproto-mode
 * vscode: https://github.com/ilylia/sproto-support
+* nvim: https://github.com/nvim-treesitter/nvim-treesitter
 
  
