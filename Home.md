@@ -12,6 +12,8 @@ Implementations and bindings
 * golang version: https://github.com/xjdrew/gosproto
 * PHP version: https://github.com/firedtoad/psproto
 * JS version: https://github.com/zhangshiqian1214/sproto-js
+* TS version:
+https://github.com/hanxi/sproto-js
 
 Syntax files for editor
 ====
